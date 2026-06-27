@@ -1,0 +1,156 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Roboto:ital@0;1&family=Young+Serif&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital@0;1&family=Young+Serif&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    
+    font-size: 1.24rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #ffffff;
+   
+    width: auto;
+  
+    font-family: 'Open Sans', sans-serif;
+
+    background-image: url(images/bg-desktop.svg);
+    background-color: hsl(257, 40%, 49%) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    
+
+}
+
+.wrapper{
+ 
+    margin-block: 50px;
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    padding: 0.5em;
+    
+}
+
+.two-column-layout{
+    display: flex;
+    flex-direction: row;
+  
+       
+}
+
+.two-col-img{
+    width: 100%;
+    padding: 1em;
+    
+}
+
+.intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100%;
+    padding: 2em;
+   
+     
+}
+
+
+img{
+    display: block;
+    max-width: 100%;
+    
+}
+
+header{
+    margin-bottom: 30px;
+}
+
+
+
+h1{
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.375rem;
+    font-weight: 600;
+    
+}
+
+p{
+    font-size: 1rem;
+    font-family: 'Open Sans';
+    margin-block: 15px;
+}
+
+
+button{
+    padding: 20px;
+    border-radius: 50px;
+    width: 40%;
+    border: none;
+    color: rgb(58, 56, 56);
+}
+
+button:hover{
+    cursor: pointer;
+    color: #ffffff;
+    background-color: hsl(300, 69%, 71%);
+}
+
+.attribution{
+    display: flex;
+    justify-content:flex-end;
+    gap: 16px;
+    
+    
+}
+
+ion-icon:hover{
+    cursor: pointer;
+    background-color: hsl(300, 69%, 71%);
+}
+
+
+@media (max-width:700px) {
+    body{
+        background-image: url(images/bg-mobile.svg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+    }
+
+    .two-column-layout{
+        flex-direction: column;
+    }
+    .two-col-img{
+        width: 80%;
+        justify-content: center;
+       
+    }
+    
+  
+    h1{
+        font-size: 1.8rem;
+    }
+    
+    p{
+        font-size: 0.9rem;
+    }
+    .two-col__text{
+       text-align: center;
+    }
+    .attribution{
+        justify-content: center;
+    }
+}
